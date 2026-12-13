@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Optimizer.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+eff8cd6146ab7e4067f2d8bb1827c861ccfed55f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+23af7190e6b3f9a414c161d4760a0744098a8fc7")]
 [assembly: System.Reflection.AssemblyProductAttribute("Optimizer.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Optimizer.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
