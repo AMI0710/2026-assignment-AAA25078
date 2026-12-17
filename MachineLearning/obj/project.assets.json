@@ -1,11 +1,48 @@
 {
   "version": 4,
   "targets": {
-    "net10.0": {}
+    "net10.0": {
+      "LinearAlgebra/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "Statistics": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/LinearAlgebra.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/LinearAlgebra.dll": {}
+        }
+      },
+      "Statistics/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/Statistics.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Statistics.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "LinearAlgebra/1.0.0": {
+      "type": "project",
+      "path": "../LinearAlgebra/LinearAlgebra.csproj",
+      "msbuildProject": "../LinearAlgebra/LinearAlgebra.csproj"
+    },
+    "Statistics/1.0.0": {
+      "type": "project",
+      "path": "../Statistics/Statistics.csproj",
+      "msbuildProject": "../Statistics/Statistics.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net10.0": []
+    "net10.0": [
+      "LinearAlgebra >= 1.0.0"
+    ]
   },
   "packageFolders": {
     "C:\\Users\\amits\\.nuget\\packages\\": {}
@@ -34,7 +71,11 @@
         "net10.0": {
           "framework": "net10.0",
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\amits\\OneDrive\\デスクトップ\\2026-assignment-AAA25078\\LinearAlgebra\\LinearAlgebra.csproj": {
+              "projectPath": "C:\\Users\\amits\\OneDrive\\デスクトップ\\2026-assignment-AAA25078\\LinearAlgebra\\LinearAlgebra.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
