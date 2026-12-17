@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MachineLearning.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6434dac9d80080b22d26057162eb606871a08dfe")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+505b39c68cc66386d46ffbb66f288bf5bf8cb15f")]
 [assembly: System.Reflection.AssemblyProductAttribute("MachineLearning.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MachineLearning.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
